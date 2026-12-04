@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-
+url = "https://api.github.com/users/torvalds"
 request =Request(url,headers={"User-Agent": "main-version"})
 
 with urlopen(request, timeout=10) as response:
