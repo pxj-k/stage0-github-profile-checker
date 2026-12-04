@@ -14,7 +14,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 url = "https://api.github.com/users/torvalds"
-request = Request(url, headers={"User-Agent": "stage-0-practice"})
+request = Request(url, headers={"User-Agent": "main-version"})
 
 with urlopen(request, timeout=10) as response:
     text = response.read().decode("utf-8")
