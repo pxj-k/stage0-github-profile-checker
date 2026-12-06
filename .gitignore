@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 
+# 程序运行时输出（每次 py github_profile.py 都会重写，历史里已有样本）
+result.txt
+
 # 断点/临时文件
 *.tmp
 *.bak
